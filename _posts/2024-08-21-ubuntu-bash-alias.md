@@ -57,3 +57,5 @@ unset color_prompt force_color_prompt
 
 - [ble.sh](https://github.com/akinomyoga/ble.sh)
 - [Setup ble.sh for PowerShell-like history completion in bash](https://gist.github.com/rkitover/970543715c23976ca86a6c3390f2cbf2)
+- [Bash 命令行效率增强：Flyline + Atuin 配置、用法与相关工具](/blog/2026/bash-flyline-atuin-setup-and-usage/)：Flyline + flycomp 实时补全、Atuin 历史管理与过滤、以及拼写纠错工具 [Typo](https://github.com/yuluo-yx/typo)
+- [Awesome-Bash-Aliases](https://github.com/ctrlaltvikas/Awesome-Bash-Aliases)：目录切换（`mkcd`、`croot`、`up`）、Git 快捷命令等模块化 Bash alias / 函数集合
